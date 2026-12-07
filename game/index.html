@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lantern Cup — Ember Coast vs Harbour Lights</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #0a1f14; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; font-family: Verdana, Geneva, sans-serif; }
+  #wrap { width: min(1280px, 100vw); }
+  canvas { display: block; width: 100%; height: auto; background: #1d7a3a; cursor: crosshair; }
+  #help { color: #cfe8d4; font-size: 13px; text-align: center; padding: 8px 10px 12px; line-height: 1.5; }
+  #help b { color: #ffd75e; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="help"><b>WASD / Arrows</b> move &nbsp;·&nbsp; <b>Shift</b> sprint (stamina) &nbsp;·&nbsp; <b>X</b> pass &nbsp;·&nbsp; <b>Space / C</b> shoot &nbsp;·&nbsp; <b>Click a teammate</b> to pass to them, <b>click the pitch</b> to run there &nbsp;·&nbsp; <b>P</b> pause &nbsp;·&nbsp; <b>M</b> mute &nbsp;·&nbsp; <b>R</b> restart after full time</div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
